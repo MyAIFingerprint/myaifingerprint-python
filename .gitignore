@@ -1,0 +1,12 @@
+# auto-generated
+*.pyc
+__pycache__/
+*.egg-info/
+dist/
+build/
+.eggs/
+.env
+.venv/
+*.so
+.pytest_cache/
+.mypy_cache/
