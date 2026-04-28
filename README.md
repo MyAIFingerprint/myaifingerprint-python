@@ -109,6 +109,7 @@ artifact = client.submit_artifact(
     "2026-04-15",
     artifact_type="speech",
     content_text="...",
+    operator_email="ops@example.com",
     auto_analyze=True,
 )
 

@@ -216,6 +216,7 @@ class MAIF:
         content_text: str | None = None,
         source_url: str | None = None,
         author_name: str | None = None,
+        operator_email: str | None = None,
         tags: list[str] | None = None,
         auto_analyze: bool = False,
     ) -> dict:
@@ -236,6 +237,8 @@ class MAIF:
             body["source_url"] = source_url
         if author_name:
             body["author_name"] = author_name
+        if operator_email:
+            body["operator_email"] = operator_email
         if tags:
             body["tags"] = tags
         return self._post("/api/artifacts", body)
@@ -413,6 +416,7 @@ class AsyncMAIF:
         content_text: str | None = None,
         source_url: str | None = None,
         author_name: str | None = None,
+        operator_email: str | None = None,
         tags: list[str] | None = None,
         auto_analyze: bool = False,
     ) -> dict:
@@ -430,6 +434,8 @@ class AsyncMAIF:
             body["source_url"] = source_url
         if author_name:
             body["author_name"] = author_name
+        if operator_email:
+            body["operator_email"] = operator_email
         if tags:
             body["tags"] = tags
         return await self._post("/api/artifacts", body)
